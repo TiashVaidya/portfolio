@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OnPoint — Mobile Appointment App · Tiash Vaidya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:ital@1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="cursorGlow"></div>
+
+  <nav class="nav" id="nav">
+    <div class="container">
+      <a href="index.html" class="nav__logo">Tiash Vaidya</a>
+      <ul class="nav__links">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav__right">
+        <a href="index.html#contact" class="btn btn--dark">Get in touch</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="navMobile">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="proj-hero">
+    <div class="container">
+      <p class="proj-tags reveal">HEALTHCARE &nbsp;·&nbsp; MOBILE UX &nbsp;·&nbsp; ACCESSIBILITY</p>
+      <h1 class="proj-h1 reveal reveal-d1">OnPoint — Mobile<br>Appointment App</h1>
+      <p class="proj-sub reveal reveal-d2">Streamlining medical appointment management for nurse practitioners in the US — designed for clinical environments with strict accessibility standards.</p>
+    </div>
+  </section>
+
+  <!-- Meta -->
+  <div class="proj-meta">
+    <div class="container">
+      <div class="proj-meta-grid reveal">
+        <div>
+          <p class="proj-meta-col__lbl">Year</p>
+          <p class="proj-meta-col__val">2025</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Role</p>
+          <p class="proj-meta-col__val">Product Designer / Lead UI UX</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Platform</p>
+          <p class="proj-meta-col__val">Mobile (iOS)</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Company</p>
+          <p class="proj-meta-col__val">Advantmed LLC</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cover Image -->
+  <div class="container">
+    <img class="proj-cover reveal" src="img/OnPoint-Cover-Photo.png" alt="OnPoint mobile app preview" loading="lazy" style="aspect-ratio: 17/10; object-fit: contain; width: 90%; margin-left: auto; margin-right: auto;" />
+  </div>
+
+  <!-- Body -->
+  <div class="container">
+    <div class="proj-body">
+
+      <div class="proj-section reveal">
+        <h2>Project Goals</h2>
+        <p>OnPoint is a mobile application used by nurse practitioners across the US to manage their patient appointment schedules. The existing app had grown dated and difficult to navigate — the brief was to redesign it from the ground up with a fresh rebrand and a sharper focus on the people using it in the field.</p>
+        <ol class="proj-list">
+          <li><strong>Rebrand the existing application</strong> — the product needed a visual identity refresh that felt modern, clinical-grade, and trustworthy. This meant revisiting the colour system, typography, iconography, and component library to bring the app in line with current design standards while maintaining the professional tone required in a healthcare context.</li>
+          <li><strong>Empower nurses to self-manage appointments</strong> — a core frustration with the previous version was that nurses had to go through administrative channels for actions they should be able to handle themselves. The redesigned app needed to give them full, confident control over booking new appointments, modifying existing ones, and cancelling when needed — all from their mobile device.</li>
+          <li><strong>Simplify and speed up the experience</strong> — clinical environments are fast-paced and high-pressure. Every unnecessary tap, unclear label, or buried option adds friction that nurses can't afford. The goal was an interface that lets them complete appointment tasks quickly and without second-guessing, even mid-shift.</li>
+          <li><strong>Design for accessibility from the start</strong> — given the diverse range of users and the conditions under which the app is used, accessibility was a core goal rather than a retrofit. The redesign had to meet WCAG 2.1 AA standards across contrast, touch targets, focus management, and screen reader support.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Requirements</h2>
+        <p>The redesign came with a set of requirements that balanced regulatory obligations, technical constraints, and a clear shift in how the product needed to function for its users.</p>
+        <ol class="proj-list">
+          <li><strong>US HIPAA compliance</strong> — as a healthcare application handling patient appointment data, OnPoint had to meet strict HIPAA requirements throughout. This shaped decisions around data visibility, session handling, and how sensitive information was surfaced in the UI — ensuring that protected health information was only accessible to the right people, in the right context, with appropriate safeguards in place.</li>
+          <li><strong>Redesign and maintain a unified design system</strong> — the rebrand wasn't just a visual refresh. A structured, maintainable design system needed to be established and documented so that future updates could be made consistently without introducing visual drift. Component definitions, colour tokens, type scales, and interaction patterns were all standardised as part of this requirement.</li>
+          <li><strong>Reduce the application footprint by eliminating unnecessary pages</strong> — the previous version had accumulated screens that added navigation complexity without adding real value. A key requirement was to audit and consolidate — merging overlapping views, removing redundant steps, and tightening the information architecture so the app felt leaner and faster without losing any functionality nurses actually relied on.</li>
+          <li><strong>Convert the app into a personal portal for nurses</strong> — rather than a transactional tool that only handled booking actions, the redesigned OnPoint needed to function as a centralised hub. Nurses should be able to view, manage, and track everything related to their appointments in one place — upcoming schedules, past visits, patient notes, and status updates — without having to leave the app or chase information elsewhere.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <img src="img/OnPoint-Design-System.png" alt="OnPoint design system" loading="lazy" style="width: 100%; aspect-ratio: 17/10; object-fit: contain; display: block; margin: 0;" />
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Design Process</h2>
+        <p>The process was rooted in direct user research from the start — every structural and visual decision was informed by the people who use the product daily, then validated before handing off to development.</p>
+        <div class="proj-steps">
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">01</span>
+            <p class="proj-step-card__title">User Interviews</p>
+            <ul>
+              <li>Interviewed nurses and their managers</li>
+              <li>Surfaced real pain points with the existing app</li>
+              <li>Captured both frontline and supervisory perspectives</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">02</span>
+            <p class="proj-step-card__title">Usability Testing on the Old Version</p>
+            <ul>
+              <li>Ran structured usability tests on the existing app</li>
+              <li>Identified where users got stuck, made errors, or abandoned tasks</li>
+              <li>Established a clear baseline to design against</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">03</span>
+            <p class="proj-step-card__title">Design System, Information Architecture &amp; Data Workflows</p>
+            <ul>
+              <li>Built a new design system to support the rebrand</li>
+              <li>Restructured IA to reflect how nurses think about their work</li>
+              <li>Mapped data workflows to surface the right info at the right moment</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">04</span>
+            <p class="proj-step-card__title">Wireframes &amp; Figma Prototypes</p>
+            <ul>
+              <li>Translated architecture into low-fidelity wireframes</li>
+              <li>Progressed to interactive high-fidelity prototypes in Figma</li>
+              <li>Each stage reviewed and approved before advancing</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">05</span>
+            <p class="proj-step-card__title">Design Handover &amp; Development Monitoring</p>
+            <ul>
+              <li>Delivered full handover with component specs and interaction notes</li>
+              <li>Stayed involved during build to review implementation fidelity</li>
+              <li>Signed off on product before release to users</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Outcome</h2>
+        <p>The redesigned OnPoint app delivered meaningful improvements across usability, scope, and product value — and left me with lessons that have shaped how I approach every project since.</p>
+        <ol class="proj-list">
+          <li><strong>Improved experience for nurses</strong> — the redesign directly addressed the friction points surfaced in research. Navigation became faster and more intuitive, key actions were easier to find, and the overall feel of the app shifted from something nurses had to work around to something that genuinely worked for them.</li>
+          <li><strong>Reduced application page count</strong> — by auditing the existing information architecture and eliminating redundant screens, the app became leaner without losing functionality. Fewer pages meant less time spent navigating and a cleaner mental model for users who needed to move quickly between tasks.</li>
+          <li><strong>Expanded into a nurse portal</strong> — new pages were introduced to transform OnPoint from a booking tool into a centralised appointment portal. Nurses gained a single place to view schedules, track appointment history, access relevant patient context, and stay across everything appointment-related without switching between systems.</li>
+          <li><strong>Key learnings</strong> — this project reinforced the value of usability testing early and often. Testing on the old version gave us precise, evidence-backed targets to design against rather than guesses. It also underlined how much can be gained by engaging directly with different teams within an organisation — nurses and managers had distinct needs that only became clear through direct conversation, and bridging that gap early saved significant rework down the line.</li>
+        </ol>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="proj-back-bar">
+    <div class="container">
+      <a href="index.html#projects" class="proj-back">← Back to Projects</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">© 2026 Tiash Vaidya. All rights reserved.</p>
+      <p class="footer__name">Product Designer &amp; Lead UI/UX</p>
+    </div>
+  </footer>
+
+  <script src="JavaScript/main.js"></script>
+</body>
+</html>

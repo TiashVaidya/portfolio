@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scheduling Wizard for Operators — Tiash Vaidya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:ital@1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="cursorGlow"></div>
+
+  <nav class="nav" id="nav">
+    <div class="container">
+      <a href="index.html" class="nav__logo">Tiash Vaidya</a>
+      <ul class="nav__links">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav__right">
+        <a href="index.html#contact" class="btn btn--dark">Get in touch</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="navMobile">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="proj-hero">
+    <div class="container">
+      <p class="proj-tags reveal">HEALTHCARE &nbsp;·&nbsp; ENTERPRISE &nbsp;·&nbsp; WEB APP</p>
+      <h1 class="proj-h1 reveal reveal-d1">Scheduling Wizard<br>for Operators</h1>
+      <p class="proj-sub reveal reveal-d2">Giving clinical operators a smarter, faster way to manage complex appointment scheduling at scale — across multiple providers on the Advantmed platform.</p>
+    </div>
+  </section>
+
+  <!-- Meta -->
+  <div class="proj-meta">
+    <div class="container">
+      <div class="proj-meta-grid reveal">
+        <div>
+          <p class="proj-meta-col__lbl">Year</p>
+          <p class="proj-meta-col__val">2024</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Role</p>
+          <p class="proj-meta-col__val">Product Designer / Lead UI UX</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Platform</p>
+          <p class="proj-meta-col__val">Web</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Company</p>
+          <p class="proj-meta-col__val">Advantmed LLC</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cover Image -->
+  <div class="container">
+    <img class="proj-cover reveal" src="img/Scheduling-Wizard-Top-Banner.png" alt="Scheduling wizard interface preview" loading="lazy" style="aspect-ratio: 17/10; object-fit: contain; width: 90%; margin-left: auto; margin-right: auto;" />
+  </div>
+
+  <!-- Body -->
+  <div class="container">
+    <div class="proj-body">
+
+      <div class="proj-section reveal">
+        <h2>Project Goals</h2>
+        <p>The Scheduling Wizard was a targeted improvement effort — not a ground-up redesign, but a focused enhancement to make a complex operational tool significantly easier and faster to use.</p>
+        <ol class="proj-list">
+          <li><strong>Introduce new components to the existing design</strong> — rather than rebuilding from scratch, the goal was to identify where well-placed new components could have the most impact. This meant extending the existing design language with additions that felt native to the product while meaningfully improving how operators interacted with it.</li>
+          <li><strong>Redesign the scheduling grid for clarity and speed</strong> — the scheduling grid was the heart of the tool, but it made it difficult for operators to quickly read available timeslots and act on them. The goal was to redesign the grid so that open slots were immediately visible, easy to distinguish, and bookable in fewer steps — reducing the time and cognitive effort required to complete a scheduling task.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Requirements</h2>
+        <p>The scope for this project was deliberately tight, keeping the focus on high-impact improvements rather than wholesale change.</p>
+        <ol class="proj-list">
+          <li><strong>Make the existing design easier to understand</strong> — the primary requirement was clarity. Operators needed to be able to open the scheduling tool and immediately orient themselves — understanding the current state of the schedule, what was available, and what action to take next — without having to interpret a confusing layout.</li>
+          <li><strong>Add visual components to speed up timeslot booking</strong> — new visual elements were needed specifically to accelerate the booking flow. This meant components that communicated availability at a glance, reduced the number of interactions needed to claim a slot, and provided clear feedback once a booking was confirmed.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <img src="img/Scheduling-Wizard-Design-System.png" alt="Scheduling Wizard design system" loading="lazy" style="width: 100%; aspect-ratio: 17/10; object-fit: contain; display: block; margin: 0;" />
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Design Process</h2>
+        <p>The process leaned heavily on direct engagement with the people using the tool every day, ensuring every design decision was grounded in how operators actually worked.</p>
+        <div class="proj-steps">
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">01</span>
+            <p class="proj-step-card__title">Interviews &amp; Surveys with Operations Team</p>
+            <ul>
+              <li>Interviewed and surveyed the operations team</li>
+              <li>Surfaced specific pain points with the existing scheduling tool</li>
+              <li>Identified where improvements would have the biggest impact</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">02</span>
+            <p class="proj-step-card__title">Workflow Mapping with Business Analysts</p>
+            <ul>
+              <li>Sat with Business Analysts to understand the existing workflow</li>
+              <li>Co-drafted a revised workflow matching real scheduling decisions</li>
+              <li>Identified which parts to simplify and which to preserve</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">03</span>
+            <p class="proj-step-card__title">Multiple Design Options</p>
+            <ul>
+              <li>Developed several distinct directions for the scheduling grid</li>
+              <li>Presented multiple options for meaningful stakeholder comparison</li>
+              <li>Surfaced preferences and constraints a single option wouldn't reveal</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">04</span>
+            <p class="proj-step-card__title">A/B Testing &amp; Final Approach</p>
+            <ul>
+              <li>Put strongest candidates through A/B testing in real conditions</li>
+              <li>Results informed a clear design direction</li>
+              <li>Winning approach refined and handed off for development</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Outcome</h2>
+        <p>The improvements were validated directly with the people who used the tool, and the feedback loop continued until the operations team was genuinely satisfied with the result.</p>
+        <ol class="proj-list">
+          <li><strong>Post-release surveys with the operations team</strong> — after the new version went live, the operations team were surveyed to capture their honest response to the changes. Their feedback guided further refinements, with iterations continuing until the team confirmed the tool met their needs.</li>
+          <li><strong>Big improvements through small additions</strong> — one of the most valuable lessons from this project was seeing how much impact targeted, well-considered additions could have on an existing design. Wholesale redesigns aren't always the answer — sometimes the right new component in the right place delivers a step-change in usability without disrupting what already works.</li>
+          <li><strong>Enhancing rather than replacing</strong> — working within an existing design system and product required a different kind of discipline. It sharpened my ability to extend and improve without introducing inconsistency, and reinforced that great design is often about precision and restraint as much as creativity.</li>
+        </ol>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="proj-back-bar">
+    <div class="container">
+      <a href="index.html#projects" class="proj-back">← Back to Projects</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">© 2026 Tiash Vaidya. All rights reserved.</p>
+      <p class="footer__name">Product Designer &amp; Lead UI/UX</p>
+    </div>
+  </footer>
+
+  <script src="JavaScript/main.js"></script>
+</body>
+</html>

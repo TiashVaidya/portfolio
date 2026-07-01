@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointment Scheduling Portal — Tiash Vaidya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:ital@1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="cursorGlow"></div>
+
+  <nav class="nav" id="nav">
+    <div class="container">
+      <a href="index.html" class="nav__logo">Tiash Vaidya</a>
+      <ul class="nav__links">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav__right">
+        <a href="index.html#contact" class="btn btn--dark">Get in touch</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="navMobile">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="proj-hero">
+    <div class="container">
+      <p class="proj-tags reveal">HEALTHCARE &nbsp;·&nbsp; PATIENT EXPERIENCE &nbsp;·&nbsp; WEB APP</p>
+      <h1 class="proj-h1 reveal reveal-d1">Appointment<br>Scheduling Portal</h1>
+      <p class="proj-sub reveal reveal-d2">Reducing patient friction from first click to confirmed appointment — with clear status communication at every step of the booking journey.</p>
+    </div>
+  </section>
+
+  <!-- Meta -->
+  <div class="proj-meta">
+    <div class="container">
+      <div class="proj-meta-grid reveal">
+        <div>
+          <p class="proj-meta-col__lbl">Year</p>
+          <p class="proj-meta-col__val">2024</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Role</p>
+          <p class="proj-meta-col__val">Product Designer / Lead UI UX</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Platform</p>
+          <p class="proj-meta-col__val">Web</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Company</p>
+          <p class="proj-meta-col__val">Advantmed LLC</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cover Image -->
+  <div class="container">
+    <img class="proj-cover reveal" src="img/Appointment-Portal-Top-Banner.png" alt="Appointment scheduling portal preview" loading="lazy" style="aspect-ratio: 17/10; object-fit: contain; width: 90%; margin-left: auto; margin-right: auto;" />
+  </div>
+
+  <!-- Body -->
+  <div class="container">
+    <div class="proj-body">
+
+      <div class="proj-section reveal">
+        <h2>Project Goals</h2>
+        <p>The Appointment Scheduling Portal represented an opportunity to raise the bar across the entire Advantmed member portal — not just ship a single feature, but set a new standard for how the product looked and felt.</p>
+        <ol class="proj-list">
+          <li><strong>Introduce and implement a new design system</strong> — I led the creation of a new design system and used the Scheduling Portal as the first product to roll it out. This meant establishing consistent foundations — colour, type, spacing, components, and interaction patterns — and applying them across the member portal in a way that could scale to future features.</li>
+          <li><strong>Add new components to improve usability and navigation</strong> — alongside the design system rollout, the goal was to introduce purpose-built components that made the scheduling flow easier to move through. This included clearer step indicators, smarter form patterns, and navigation elements that kept users oriented throughout a multi-step process without losing their place or their progress.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Requirements</h2>
+        <p>The project had two tightly scoped but technically significant requirements that defined the scope of work from the start.</p>
+        <ol class="proj-list">
+          <li><strong>Replace the Google Survey plug-in with an in-house form</strong> — the existing scheduling flow relied on an embedded Google Survey, which was limiting in terms of design control, data ownership, and user experience consistency. The requirement was to replace it with a custom-built form that matched the design system and felt like a native part of the product rather than a third-party insert.</li>
+          <li><strong>Connect the form directly to the back-end routing and scheduling team</strong> — the new form needed to be wired into Advantmed's internal systems so that information submitted by users flowed directly to the routing and scheduling team without manual handoff. This required close collaboration with engineering to ensure the right data fields, validation logic, and submission handling were designed in from the start.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <img src="img/Appointment-Portal-Design-System.png" alt="Appointment Portal design system" loading="lazy" style="width: 100%; aspect-ratio: 17/10; object-fit: contain; display: block; margin: 0;" />
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Design Process</h2>
+        <p>The process was grounded in listening to existing users first, then building outward from what the data and research revealed.</p>
+        <div class="proj-steps">
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">01</span>
+            <p class="proj-step-card__title">Survey on the Old Form</p>
+            <ul>
+              <li>Attached a short survey to the end of the existing Google Survey form</li>
+              <li>Captured user sentiment while the experience was still fresh</li>
+              <li>Established a direct baseline of pain points to design against</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">02</span>
+            <p class="proj-step-card__title">Market Research</p>
+            <ul>
+              <li>Reviewed healthcare and enterprise scheduling approaches</li>
+              <li>Identified patterns worth adopting and conventions users already know</li>
+              <li>Found opportunities to differentiate where existing approaches fell short</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">03</span>
+            <p class="proj-step-card__title">Information Architecture with Business Analyst</p>
+            <ul>
+              <li>Mapped what information to collect, in what order</li>
+              <li>Ensured form structure aligned with back-end routing requirements</li>
+              <li>Driven by real operational needs, not assumptions</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">04</span>
+            <p class="proj-step-card__title">Wireframes &amp; High-Fidelity Designs</p>
+            <ul>
+              <li>Built wireframes using the new design system as foundation</li>
+              <li>Progressed to fully detailed high-fidelity Figma designs</li>
+              <li>Design system kept work consistent and reduced decision time</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">05</span>
+            <p class="proj-step-card__title">Handover Document</p>
+            <ul>
+              <li>Co-authored handover document with the Business Analyst</li>
+              <li>Combined UX specs with functional and data requirements</li>
+              <li>Gave engineering a single source of truth for design and system behaviour</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Outcome</h2>
+        <p>The impact of the redesign was measured concretely by comparing behavioural data from the old and new versions side by side — both ran with a contact number, making it possible to track when users chose to call rather than complete the form online.</p>
+        <ol class="proj-list">
+          <li><strong>Fewer calls, more completed forms</strong> — analysis comparing the two versions showed a clear shift: the redesigned form received fewer phone calls and saw more users completing the scheduling process online from start to finish. This directly validated the goal of creating an experience people could navigate with confidence, without needing to reach for the phone.</li>
+          <li><strong>Reduced drop-off rate</strong> — the number of users leaving before completing the form fell compared to the old Google Survey, reflecting the improved clarity of the new flow and the reduced friction in moving between steps.</li>
+          <li><strong>Cross-functional collaboration</strong> — this project deepened my ability to work effectively across disciplines. Partnering closely with a Business Analyst to co-produce a handover document was a new working mode that produced a much tighter, more complete artefact than a standard design handoff alone.</li>
+          <li><strong>Working with unfamiliar users</strong> — the scheduling team and the users of this form were a different audience from the clinical staff I had worked with previously. Learning to understand and design for a new user group — their mental models, their workflows, and their expectations — reinforced the value of going back to research rather than relying on assumptions carried over from other projects.</li>
+        </ol>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="proj-back-bar">
+    <div class="container">
+      <a href="index.html#projects" class="proj-back">← Back to Projects</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">© 2026 Tiash Vaidya. All rights reserved.</p>
+      <p class="footer__name">Product Designer &amp; Lead UI/UX</p>
+    </div>
+  </footer>
+
+  <script src="JavaScript/main.js"></script>
+</body>
+</html>

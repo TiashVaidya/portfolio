@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rinfras Website Redesign — Tiash Vaidya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:ital@1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="cursorGlow"></div>
+
+  <nav class="nav" id="nav">
+    <div class="container">
+      <a href="index.html" class="nav__logo">Tiash Vaidya</a>
+      <ul class="nav__links">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav__right">
+        <a href="index.html#contact" class="btn btn--dark">Get in touch</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="navMobile">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="proj-hero">
+    <div class="container">
+      <p class="proj-tags reveal">WEB DESIGN &nbsp;·&nbsp; UX REDESIGN &nbsp;·&nbsp; DIGITAL TRANSFORMATION</p>
+      <h1 class="proj-h1 reveal reveal-d1">Rinfras Website<br>Redesign</h1>
+      <p class="proj-sub reveal reveal-d2">Modernising a Sydney tech consultancy's digital presence — improving brand clarity, service discoverability, and user engagement from the ground up.</p>
+    </div>
+  </section>
+
+  <!-- Meta -->
+  <div class="proj-meta">
+    <div class="container">
+      <div class="proj-meta-grid reveal">
+        <div>
+          <p class="proj-meta-col__lbl">Year</p>
+          <p class="proj-meta-col__val">Ongoing</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Role</p>
+          <p class="proj-meta-col__val">Lead UX Designer</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Platform</p>
+          <p class="proj-meta-col__val">Web</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Company</p>
+          <p class="proj-meta-col__val">Rinfras Pty Ltd</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cover Image -->
+  <div class="container">
+    <img class="proj-cover reveal" src="img/Rinfras-Top-Banner.png" alt="Rinfras website redesign preview" loading="lazy" style="aspect-ratio: 17/10; object-fit: contain; width: 90%; margin-left: auto; margin-right: auto;" />
+  </div>
+
+  <!-- Body -->
+  <div class="container">
+    <div class="proj-body">
+
+      <div class="proj-section reveal">
+        <h2>Project Goals</h2>
+        <p>Rinfras approached me with a clear mandate: their existing website was underperforming commercially and no longer reflected the calibre of work they deliver as a technology consultancy. The brief centred on four core goals.</p>
+        <ol class="proj-list">
+          <li><strong>Drive more business</strong> — the website needed to work harder as a sales tool, communicating Rinfras's services and value proposition clearly enough that prospective clients could self-qualify and make contact with confidence.</li>
+          <li><strong>Visual overhaul</strong> — the existing design felt dated and inconsistent, creating a gap between Rinfras's actual capabilities and the impression left on visitors. The goal was a modern, polished aesthetic that builds credibility at a glance.</li>
+          <li><strong>Improve page performance</strong> — slow page loads were hurting both user experience and search rankings, so improving page speed and overall technical hygiene was baked into the brief from the start.</li>
+          <li><strong>Meet WCAG 2.1 AA standards</strong> — ensuring the site is usable by everyone, and positioning Rinfras as a consultancy that takes inclusive design seriously.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Requirements</h2>
+        <p>The stakeholder brief translated into three clear design requirements that shaped every decision across the project.</p>
+        <ol class="proj-list">
+          <li><strong>Tone and usability</strong> — the existing site felt corporate and impersonal. Rinfras wanted a warmer, more approachable voice without losing professionalism. Content needed to be scannable and clearly structured so visitors could find what they needed quickly, reducing friction at every stage of the customer journey.</li>
+          <li><strong>Brand-aligned colour system</strong> — rather than applying a generic palette, the redesign required a colour scheme rooted in Rinfras's identity: trustworthy, forward-thinking, and distinctly theirs. Colour had to work consistently across all pages, components, and states while reinforcing the firm's positioning as a premium technology partner.</li>
+          <li><strong>WCAG 2.1 AA compliance</strong> — all text and interactive elements needed to meet minimum contrast ratios, focus states had to be visible and keyboard-navigable, and the site had to be usable without a mouse. Accessibility was treated as a baseline requirement, not an afterthought.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <img src="img/Rinfras-Design-System.png" alt="Rinfras design system" loading="lazy" style="width: 100%; aspect-ratio: 17/10; object-fit: contain; display: block; margin: 0;" />
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Design Process</h2>
+        <p>The process followed a structured end-to-end flow — from understanding the people behind the brand through to a live, production-ready product.</p>
+        <div class="proj-steps">
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">01</span>
+            <p class="proj-step-card__title">UX Research &amp; Internal Interviews</p>
+            <ul>
+              <li>Ran surveys and interviews with Rinfras employees</li>
+              <li>Grounded redesign in authentic brand values</li>
+              <li>Established foundation for the new design system</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">02</span>
+            <p class="proj-step-card__title">Competitive Analysis</p>
+            <ul>
+              <li>Audited competitor and peer consultancy websites</li>
+              <li>Benchmarked against current industry standards</li>
+              <li>Informed layout, visual hierarchy, and tone decisions</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">03</span>
+            <p class="proj-step-card__title">Wireframes, High-Fidelity Designs &amp; Prototyping</p>
+            <ul>
+              <li>Progressed from low-fidelity wireframes to high-fidelity Figma screens</li>
+              <li>Presented each stage for stakeholder review and sign-off</li>
+              <li>Interactive prototypes validated user flows before development</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">04</span>
+            <p class="proj-step-card__title">Development &amp; Deployment</p>
+            <ul>
+              <li>Built in React with Tailwind CSS</li>
+              <li>Component-driven codebase for easy maintenance</li>
+              <li>Deployed and hosted online</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Outcome</h2>
+        <p>This website is currently in development and will be live soon.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="proj-back-bar">
+    <div class="container">
+      <a href="index.html#projects" class="proj-back">← Back to Projects</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">© 2026 Tiash Vaidya. All rights reserved.</p>
+      <p class="footer__name">Product Designer &amp; Lead UI/UX</p>
+    </div>
+  </footer>
+
+  <script src="JavaScript/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POS System for Supermarkets — Tiash Vaidya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:ital@1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="cursorGlow"></div>
+
+  <nav class="nav" id="nav">
+    <div class="container">
+      <a href="index.html" class="nav__logo">Tiash Vaidya</a>
+      <ul class="nav__links">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav__right">
+        <a href="index.html#contact" class="btn btn--dark">Get in touch</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="navMobile">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="proj-hero">
+    <div class="container">
+      <p class="proj-tags reveal">PRODUCT DESIGN &nbsp;·&nbsp; RETAIL TECH &nbsp;·&nbsp; UX DESIGN</p>
+      <h1 class="proj-h1 reveal reveal-d1">POS System for<br>Supermarkets</h1>
+      <p class="proj-sub reveal reveal-d2">A simpler, faster checkout experience for independent supermarket operators — reducing training time and streamlining daily workflows.</p>
+    </div>
+  </section>
+
+  <!-- Meta -->
+  <div class="proj-meta">
+    <div class="container">
+      <div class="proj-meta-grid reveal">
+        <div>
+          <p class="proj-meta-col__lbl">Year</p>
+          <p class="proj-meta-col__val">2026</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Role</p>
+          <p class="proj-meta-col__val">Product Designer</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Platform</p>
+          <p class="proj-meta-col__val">Desktop / Tablet</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Company</p>
+          <p class="proj-meta-col__val">Ongoing Project</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cover Image -->
+  <div class="container">
+    <img class="proj-cover reveal" src="img/QuickMart-Top-Banner.png" alt="POS system interface preview" loading="lazy" style="aspect-ratio: 17/10; object-fit: contain; width: 90%; margin-left: auto; margin-right: auto;" />
+  </div>
+
+  <!-- Body -->
+  <div class="container">
+    <div class="proj-body">
+
+      <div class="proj-section reveal">
+        <h2>Project Goals</h2>
+        <p>The brief was to design a point-of-sale system UI tailored specifically for small to mid-size supermarkets — businesses that often rely on off-the-shelf software that feels too complex, too generic, or too slow for their daily reality. The goal was to build something purpose-fit: fast to learn, efficient to use, and clearly structured around the two distinct people who interact with it.</p>
+        <ol class="proj-list">
+          <li><strong>Team Member version</strong> — designed for frontline staff handling checkout operations day to day. The interface needed to be simple enough for new hires to pick up with minimal training, with a clear visual hierarchy that surfaces the most common actions — scanning items, applying discounts, processing payments, and handling returns — without clutter or unnecessary steps. Speed and error reduction were the primary measures of success.</li>
+          <li><strong>Manager version</strong> — designed for supervisors and store owners who need oversight and control. This version layered in additional capabilities: real-time sales reporting, inventory management, staff performance visibility, discount and pricing controls, and end-of-day reconciliation. The challenge was extending the same core interface without making it feel like a different product — managers still needed to jump into checkout operations when required.</li>
+          <li><strong>Unified design language</strong> — both versions needed to share a consistent visual system so switching between them felt natural. A clear role-based access model meant staff only saw what was relevant to them, reducing cognitive load and the risk of accidental changes to system settings.</li>
+          <li><strong>Optimised for the environment</strong> — supermarket checkout counters are fast-paced and often loud. The UI needed to work well on both desktop terminals and tablet screens, with large touch targets, high contrast, and clear feedback states that hold up under real working conditions.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Requirements</h2>
+        <p>The design brief came with clear, non-negotiable requirements that shaped the system from the ground up.</p>
+        <ol class="proj-list">
+          <li><strong>Desktop and tablet compatibility</strong> — the interface had to work seamlessly across both form factors without a degraded experience on either. Layouts, touch targets, and information density all needed to adapt appropriately, given that some stores run fixed desktop terminals while others use handheld or countertop tablets at the point of sale.</li>
+          <li><strong>Approachable, easy-to-use components</strong> — every UI element needed to be immediately intuitive. Buttons, input fields, product tiles, and modals were designed to be self-explanatory, reducing the likelihood of staff errors during busy checkout periods and minimising the need for supervisor intervention.</li>
+          <li><strong>Streamlined navigation with minimal steps to checkout</strong> — one of the core friction points in existing POS systems is the number of screens and taps required to get from product selection to a completed transaction. The requirement was to collapse this journey as much as possible — keeping product browsing, cart management, and payment processing within a single coherent flow rather than spread across multiple pages.</li>
+          <li><strong>WCAG 2.1 AA compliance</strong> — accessibility was a baseline requirement across both the team member and manager versions. This covered sufficient colour contrast on all interactive and text elements, clearly visible focus states for keyboard navigation, and interface patterns that hold up under assistive technology — ensuring the system is usable by all staff regardless of ability.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <img src="img/QuickMart-Design-System.png" alt="QuickMart design system" loading="lazy" style="width: 100%; aspect-ratio: 17/10; object-fit: contain; display: block; margin: 0;" />
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Design Process</h2>
+        <p>The process was methodical and evidence-driven — every design decision was grounded in research, validated through testing, and signed off before moving forward.</p>
+        <div class="proj-steps">
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">01</span>
+            <p class="proj-step-card__title">Colour Scheme &amp; Design System</p>
+            <ul>
+              <li>Client provided brand colour scheme as starting point</li>
+              <li>Built full design system: typography, spacing, components, colour tokens</li>
+              <li>Ensured visual consistency across team member and manager versions</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">02</span>
+            <p class="proj-step-card__title">Competitive Analysis &amp; Market Research</p>
+            <ul>
+              <li>Audited existing POS systems and retail software</li>
+              <li>Researched supermarket workflows and staff expectations</li>
+              <li>Shaped navigation, product browsing, and checkout flow decisions</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">03</span>
+            <p class="proj-step-card__title">Wireframing &amp; High-Fidelity Prototypes</p>
+            <ul>
+              <li>Started with low-fidelity wireframes to lock in layout and flow</li>
+              <li>Elevated to high-fidelity Figma prototypes across desktop and tablet</li>
+              <li>Covered all key screens and user roles</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">04</span>
+            <p class="proj-step-card__title">A/B Testing &amp; Design Selection</p>
+            <ul>
+              <li>Tested two prototype variants for usability and task completion speed</li>
+              <li>Tester feedback identified a clear winner</li>
+              <li>Selected design refined and handed off with full documentation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Outcome</h2>
+        <p>The QuickMart POS system is currently in active development. Designs have been finalised, approved, and handed off — the product is being built and is on track to launch soon. Full outcome metrics, usability findings, and post-launch reflections will be documented here once the system goes live.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="proj-back-bar">
+    <div class="container">
+      <a href="index.html#projects" class="proj-back">← Back to Projects</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">© 2026 Tiash Vaidya. All rights reserved.</p>
+      <p class="footer__name">Product Designer &amp; Lead UI/UX</p>
+    </div>
+  </footer>
+
+  <script src="JavaScript/main.js"></script>
+</body>
+</html>

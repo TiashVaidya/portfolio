@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarePoint — Digital Medical Form · Tiash Vaidya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:ital@1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="cursorGlow"></div>
+
+  <nav class="nav" id="nav">
+    <div class="container">
+      <a href="index.html" class="nav__logo">Tiash Vaidya</a>
+      <ul class="nav__links">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav__right">
+        <a href="index.html#contact" class="btn btn--dark">Get in touch</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="navMobile">
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="proj-hero">
+    <div class="container">
+      <p class="proj-tags reveal">HEALTHCARE &nbsp;·&nbsp; MOBILE &nbsp;·&nbsp; ACCESSIBILITY</p>
+      <h1 class="proj-h1 reveal reveal-d1">CarePoint — Digital<br>Medical Form</h1>
+      <p class="proj-sub reveal reveal-d2">Taking patient intake from paper to a polished, accessible mobile experience — built WCAG 2.1 AA compliant for nurse practitioners in the US.</p>
+    </div>
+  </section>
+
+  <!-- Meta -->
+  <div class="proj-meta">
+    <div class="container">
+      <div class="proj-meta-grid reveal">
+        <div>
+          <p class="proj-meta-col__lbl">Year</p>
+          <p class="proj-meta-col__val">2025</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Role</p>
+          <p class="proj-meta-col__val">Product Designer / Lead UI UX</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Platform</p>
+          <p class="proj-meta-col__val">Mobile (iOS)</p>
+        </div>
+        <div>
+          <p class="proj-meta-col__lbl">Company</p>
+          <p class="proj-meta-col__val">Advantmed LLC</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cover Image -->
+  <div class="container">
+    <img class="proj-cover reveal" src="img/CarePoint-Top-Banner.png" alt="CarePoint digital medical form preview" loading="lazy" style="aspect-ratio: 17/10; object-fit: contain; width: 90%; margin-left: auto; margin-right: auto;" />
+  </div>
+
+  <!-- Body -->
+  <div class="container">
+    <div class="proj-body">
+
+      <div class="proj-section reveal">
+        <h2>Project Goals</h2>
+        <p>CarePoint is a mobile application used by nurse practitioners to complete and manage patient appointment documentation. The brief was to redesign the existing application with a focus on speed, compliance, and reducing the administrative burden placed on nurses during and after appointments.</p>
+        <ol class="proj-list">
+          <li><strong>Help nurses complete appointments faster</strong> — the existing workflow required too many steps and too much manual input, slowing nurses down at the point of care. The primary goal was to redesign the experience so nurses could move through their appointment tasks with significantly less friction, freeing up more time for patient care.</li>
+          <li><strong>Redesign workflows end to end</strong> — beyond surface-level UI changes, the underlying workflows needed a structural rethink. Forms, data entry sequences, and task flows were all reviewed to eliminate redundancy and ensure the sequence of actions matched how nurses actually worked in practice.</li>
+          <li><strong>Meet state and insurance company policies</strong> — nurse practitioners operate under a complex web of state regulations and insurance requirements that directly dictate what information must be captured, when, and how. The redesign had to accommodate these policy constraints without making the experience feel like a compliance exercise.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Requirements</h2>
+        <p>The requirements for CarePoint were shaped equally by regulatory obligations, stakeholder expectations, and the lived reality of nurses in the field.</p>
+        <ol class="proj-list">
+          <li><strong>US HIPAA compliance</strong> — all design decisions involving patient data had to meet HIPAA standards. This covered how information was displayed, who could access it, session management, and ensuring that no protected health information was ever exposed inappropriately within the interface.</li>
+          <li><strong>Meet client requirements</strong> — the internal product team had specific functional requirements for the redesign, covering feature scope, platform behaviour, and integration points with existing systems. These were treated as fixed constraints and incorporated alongside the research and design work.</li>
+          <li><strong>Align UI/UX with state governance policy</strong> — different US states have different rules governing how nurse practitioners document and submit appointment data. The interface needed to adapt to these governance requirements, ensuring the correct fields, formats, and submission flows were in place for the relevant jurisdictions.</li>
+          <li><strong>Add new features to reduce time-load for nurses</strong> — beyond the redesign, the brief included introducing targeted new features — such as pre-populated fields, smart defaults, and streamlined data entry patterns — specifically aimed at reducing the time nurses spend on administrative tasks per appointment.</li>
+        </ol>
+      </div>
+
+      <div class="proj-section reveal">
+        <img src="img/CarePoint-Design-System.png" alt="CarePoint design system" loading="lazy" style="width: 100%; aspect-ratio: 17/10; object-fit: contain; display: block; margin: 0;" />
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Design Process</h2>
+        <p>The process was collaborative and policy-informed from day one — combining stakeholder alignment, direct user research, and iterative testing at every stage.</p>
+        <div class="proj-steps">
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">01</span>
+            <p class="proj-step-card__title">Understanding Government &amp; Client Policies</p>
+            <ul>
+              <li>Reviewed state governance policies and client compliance requirements</li>
+              <li>Built design constraints upfront, not as a retrofit</li>
+              <li>Established regulatory guardrails before any design work began</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">02</span>
+            <p class="proj-step-card__title">User Interviews &amp; Surveys with Nurses</p>
+            <ul>
+              <li>Conducted interviews and surveys with nurse practitioners</li>
+              <li>Surfaced friction points, time-consuming steps, and workarounds</li>
+              <li>Findings directly shaped redesign priorities</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">03</span>
+            <p class="proj-step-card__title">Information Architecture &amp; Workflow Design</p>
+            <ul>
+              <li>Collaborated with Business Analysts and Product Owners</li>
+              <li>Drafted new IA and data workflows meeting policy and nurse expectations</li>
+              <li>Grounded structural redesign in regulatory and technical reality</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">04</span>
+            <p class="proj-step-card__title">Iterative Usability Testing</p>
+            <ul>
+              <li>Embedded usability testing throughout — not saved for the end</li>
+              <li>Tested at every stage from wireframes to high-fidelity prototypes</li>
+              <li>Findings fed directly into each next iteration</li>
+            </ul>
+          </div>
+          <div class="proj-step-card">
+            <span class="proj-step-card__num">05</span>
+            <p class="proj-step-card__title">Wireframes &amp; Prototypes</p>
+            <ul>
+              <li>Produced wireframes and interactive Figma prototypes</li>
+              <li>Used for stakeholder feedback sessions and sign-off</li>
+              <li>Provided a testable artefact at each milestone before handover</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-section reveal">
+        <h2>Outcome</h2>
+        <p>CarePoint delivered tangible improvements and a set of professional learnings that continue to inform how I approach complex, regulated design problems.</p>
+        <ol class="proj-list">
+          <li><strong>Designing within government policy frameworks</strong> — this project gave me deep, hands-on experience navigating US state governance and healthcare compliance requirements as a designer. Learning to translate policy constraints into usable, human-centred interfaces is a skill I've carried into every regulated project since.</li>
+          <li><strong>Cross-functional collaboration</strong> — working alongside Business Analysts, Product Owners, and engineering teams reinforced how much better the outcome is when design sits at the centre of a collaborative process. Shared ownership of the information architecture and workflows meant fewer surprises and a stronger final product.</li>
+          <li><strong>Solving genuinely complex design problems</strong> — CarePoint required balancing competing constraints — nurse usability, insurance requirements, state policy, HIPAA compliance, and client feature scope — simultaneously. Navigating this complexity sharpened my ability to make principled trade-offs without losing sight of the end user.</li>
+          <li><strong>Continuous iteration post-launch</strong> — the work didn't stop at release. Post-launch surveys and usability testing kept feeding back into the product, with changes shipped iteratively over time. This reinforced the value of treating design as an ongoing practice rather than a project with a fixed end date.</li>
+        </ol>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="proj-back-bar">
+    <div class="container">
+      <a href="index.html#projects" class="proj-back">← Back to Projects</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">© 2026 Tiash Vaidya. All rights reserved.</p>
+      <p class="footer__name">Product Designer &amp; Lead UI/UX</p>
+    </div>
+  </footer>
+
+  <script src="JavaScript/main.js"></script>
+</body>
+</html>
